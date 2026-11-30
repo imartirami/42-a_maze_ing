@@ -1,0 +1,6 @@
+__pycache__/
+dist/
+mazegen.egg-info/
+build/
+*.pyc
+a_maze_ing.txt
